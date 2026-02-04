@@ -8,10 +8,10 @@ InfluxDB 2.x configuration for storing Victron Energy time-series data.
 
 ## Overview
 
-InfluxDB configuration for the Victron monitoring stack:
-- Pre-configured organization and bucket
-- 7-day data retention policy
-- Optimized for energy monitoring
+InfluxDB with **zero manual setup**:
+- Organization, bucket, and admin user auto-created on first start
+- 7-day data retention policy pre-configured
+- Just run `docker compose up -d` and it's ready
 
 ## Quick Start
 
