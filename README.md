@@ -16,7 +16,20 @@ InfluxDB configuration for the Victron monitoring stack:
 ## Quick Start
 
 ```bash
-# Run with Docker
+# Clone and run
+git clone https://github.com/lubosstrejcek/victron-influxdb.git
+cd victron-influxdb
+cp .env.example .env
+docker compose up -d
+
+# Access UI
+open http://localhost:8086
+# Login: admin / victron123
+```
+
+## Alternative: Docker Run
+
+```bash
 docker run -d --name victron-influxdb \
   -p 8086:8086 \
   -e DOCKER_INFLUXDB_INIT_MODE=setup \
