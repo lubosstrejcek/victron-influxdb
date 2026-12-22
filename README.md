@@ -90,6 +90,10 @@ from(bucket: "energy")
 - [victron-nodered](https://github.com/lubosstrejcek/victron-nodered) - Node-RED flows
 - [victron-grafana](https://github.com/lubosstrejcek/victron-grafana) - Grafana dashboards
 
+## Support
+
+If this project saves you time, you can support its development with a coffee: [buymeacoffee.com/lubosstrejcek](https://buymeacoffee.com/lubosstrejcek).
+
 ## License
 
 MIT License
